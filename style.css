@@ -1,0 +1,28 @@
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: #d8fff9;
+}
+
+body {
+    background: linear-gradient(to right, #c440c9,#8d7c7c, #63a9ca);
+}
+
+button {
+    padding: 10px;
+    border-radius: 25px;
+    text-align: center;
+    margin: 5px;
+    display: inline;
+    background: linear-gradient(#00FFFF, #63a9ca, #b974bb, #c440c9);
+    border-width: 3px;
+    margin-left: 20%;
+    color: white;
+}
+
+p {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    font: "comic sans ms";
+}

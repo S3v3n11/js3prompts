@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>JS 3 Prompts</title>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content = "width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Your Super Secret Info</h1>
+    <button onclick="inputName()">Click To Input Your Name</button>
+    <button onclick="inputAge()">Click To Input Your Age</button>
+    <button onclick="inputColor()">Click To Input Your Favorite Color</button>
+    <button onclick="location.reload()">Reload Page</button>
+
+    <div id="output">
+        <p id="nameOutput"></p>
+        <p id="ageOutput"></p>
+        <p id="colorOutput"><h1 id="color"></span></p>
+    </div>
+</body>
+<script>
+    function inputName() {
+        let name = prompt("Please enter your name:");
+        if (name) {
+            alert("Hello, " + name + "! Welcome to our website.");
+            document.getElementById("nameOutput").textContent = "Hello, " + name + "! Welcome to our website.";
+        } else {
+            document.getElementById("nameOutput").textContent = "You didn't enter a name.";
+        }
+    }
+
+    function inputAge() {
+        let age = prompt("Please enter your age:");
+        if (age) {
+            alert("You are " + age + " years old.");
+            document.getElementById("ageOutput").textContent = "You are " + age + " years old.";
+        } else {
+            document.getElementById("ageOutput").textContent = "You didn't enter an age.";
+        }
+    }
+
+   function inputColor() {
+        let color = prompt("Please enter your favorite color:");
+        if (color) {
+            alert("Your favorite color is " + color + ".");
+            document.getElementById("colorOutput").textContent = "Your favorite color is " + color + ".";
+            document.getElementById("colorOutput").style.color = color;
+        } else {
+            document.getElementById("colorOutput").textContent = "You didn't enter a color.";
+            document.getElementById("colorOutput").style.color = ""; // Reset color
+        }
+    }
+</script>
+
+</html>
